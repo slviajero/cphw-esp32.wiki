@@ -44,6 +44,12 @@ Next cut the power lead from the battery, solder the switch in and pack everythi
 
 Keen observers will see on this picture, that the polarity of the battery is reversed. This is only because the batteries come in two variants. Some have ground on the right lead, others on the left lead. The battery that fit best in the box had the wrong polarity for the Wemos board so I changed it. Have a close look on battery polarities if you build this. 
 
+After testing, you can close the box and you are done. 
 
+If you do not want to use a battery, simply us a CR2032 battery and a battery holder. In this case, the leads go directly to the VP and GND pins of the board. 
+
+## Wemos D1 R1 ESP32
+
+These boards have a UNO form factor. They can be powered with a standard power bar. Alternatively a 9V battery can be used. The key is a bit bigger but works just as well.
 
 
