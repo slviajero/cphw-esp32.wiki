@@ -1,5 +1,27 @@
+# The Software
+
 This is a minimal app to be used as key for the Copenhagen Wheel 
 
 The app finds the characteristic string of a wheel and then sends the passcode. With this a connection is established and the wheel is unlocked. After the unlock the ESP32 can be switched off and the wheel continues to run. There is a default timeout of the wheel of 10 minutes for a disconnect. If the bike is parked for this time, the key has to be used again. If the bike is in motion, no key action is needed. 
 
 To make the app working the right passcode has to be found. Run the app once and then find the right passcode. Recompile it with the right passcode and you have a key for your wheel.
+
+The software is mostly identical with the original repo at https://github.com/subparpedestrian/cphw-esp32
+
+Currently I have only added a few lines of code that make the builtin LED blink three times after unlocking the wheel. 
+
+# The Hardware
+
+Currently only ESP32 BLE capable boards are supported. I used a Wemos Lolin32 board to build a key. The board is small and has the charging logic for a Lithium Ion battery on board. This is optional of course, a normal battery is enough. 
+
+Another solution would be the Wemos D1 ESP32 boards. They have an Arduino UNO form factor and can be used with a 9V battery.
+
+Both solutions also work with a power bar.
+
+## Wemos Lolin32
+
+The board is quite small and fits in a little box. This is how the key looks like in the end: 
+
+![The Key](https://github.com/slviajero/cphw-esp32/blob/main/docs/IMG_8742.jpeg)
+
+
