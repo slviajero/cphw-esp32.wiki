@@ -24,4 +24,16 @@ The board is quite small and fits in a little box. This is how the key looks lik
 
 ![The Key](https://github.com/slviajero/cphw-esp32/blob/main/docs/IMG_8742.jpeg)
 
+(The image on the key is the logo of the Audi IT Software Development Centre, where I work).
+
+The material you need for this would be 
+* A Wemos Lolin32 board
+* A small switch or push button
+* A 3.7 volt Lithium Ion battery. 
+* A case big enough for the board
+
+![Material](https://github.com/slviajero/cphw-esp32/blob/main/docs/IMG_8737.png)
+
+
+
 
