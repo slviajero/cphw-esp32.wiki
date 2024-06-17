@@ -34,6 +34,16 @@ The material you need for this would be
 
 ![Material](https://github.com/slviajero/cphw-esp32/blob/main/docs/IMG_8737.png)
 
+To build the key, first cut two wholes in the box. One big enough for the switch and one to plug in the USB connector. This is used to charge the board and to upload new software.
+
+![The Switch](https://github.com/slviajero/cphw-esp32/blob/main/docs/IMG_8739.png)
+
+Next cut the power lead from the battery, solder the switch in and pack everything in the box. Plug in the controller. 
+
+![Packing](https://github.com/slviajero/cphw-esp32/blob/main/docs/IMG_8740.png)
+
+Keen observers will see on this picture, that the polarity of the battery is reversed. This is only because the batteries come in two variants. Some have ground on the right lead, others on the left lead. The battery that fit best in the box had the wrong polarity for the Wemos board so I changed it. Have a close look on battery polarities if you build this. 
+
 
 
 
