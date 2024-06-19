@@ -52,4 +52,8 @@ If you do not want to use a battery, simply us a CR2032 battery and a battery ho
 
 These boards have a UNO form factor. They can be powered with a standard power bar. Alternatively a 9V battery can be used. The key is a bit bigger but works just as well.
 
+![](https://github.com/slviajero/cphw-esp32/blob/main/docs/IMG_1294.jpeg)
+
+The advantage of the UNO board would be to add more peripherals, like for example a display. 
+
 
